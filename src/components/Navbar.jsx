@@ -3,7 +3,10 @@ import { useEffect, useState } from "react";
 const navItems = [
   { label: "Home", to: "#home" },
   { label: "About", to: "#about" },
+  { label: "Experience", to: "#experience" },
+  { label: "Skills", to: "#skills" },
   { label: "Projects", to: "#projects" },
+  { label: "Education", to: "#education" },
   { label: "Contact", to: "#contact" },
 ];
 
